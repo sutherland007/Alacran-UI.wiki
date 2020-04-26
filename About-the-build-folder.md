@@ -1,0 +1,1 @@
+This folder is supposed to upload the final version, but it has the old files so please don't use it BUT if we have a version to publish I'll upload it there, but for now don't use it, if you want to develop to this project use the docs pages and the assets there.
