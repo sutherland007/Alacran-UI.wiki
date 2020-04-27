@@ -1,4 +1,4 @@
-****# Welcome to the Alacran-CSS wiki!
+# Welcome to the Alacran-CSS wiki!
 
 A front end css framework forked on Metro UI CSS V3.
 
